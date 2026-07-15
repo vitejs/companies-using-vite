@@ -23,6 +23,7 @@ Add yours via a pull request!
 - Vodafone (React + Vite)
 - GE Aerospace (Vue)
 - Linear
+- Sprinkle (React + Vite)
 - StackBlitz
 - Storyblok
 - Bit
